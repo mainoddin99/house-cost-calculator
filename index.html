@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Home Building Cost Calculator (2026 US Prices)</title>
+<meta name="description" content="Free home building cost calculator and checklist by a diploma civil engineer. Estimate total cost, cement and rebar for your house in seconds.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1c2430;background:#f4f6f9;line-height:1.55}
+  .wrap{max-width:640px;margin:0 auto;padding:20px 16px 40px}
+  header{background:#0f3d5c;color:#fff;border-radius:14px;padding:26px 20px;text-align:center}
+  header h1{font-size:1.55rem;line-height:1.25;margin-bottom:10px}
+  header p{font-size:1rem;opacity:.92}
+  .card{background:#fff;border-radius:14px;padding:20px;margin-top:16px;box-shadow:0 1px 4px rgba(15,61,92,.10)}
+  .card h2{font-size:1.15rem;margin-bottom:10px;color:#0f3d5c}
+  ul.bullets{padding-left:20px}
+  ul.bullets li{margin:6px 0}
+  label{display:block;font-weight:600;margin:14px 0 6px;font-size:.95rem}
+  input,select{width:100%;padding:12px;font-size:1rem;border:1px solid #c4cedb;border-radius:10px;background:#fff}
+  .result{background:#eef6ee;border:1px solid #b9dcb9;border-radius:10px;padding:14px;margin-top:16px;display:none}
+  .result strong{color:#14532d}
+  .cta{display:block;text-align:center;background:#e07b00;color:#fff;font-weight:700;font-size:1.1rem;
+       padding:16px;border-radius:12px;text-decoration:none;margin-top:18px}
+  .cta:active{background:#c56a00}
+  .note{font-size:.88rem;color:#5a6a7d;text-align:center;margin-top:8px}
+  .trust{font-size:.92rem;color:#37475a}
+  .fiverr a{color:#0f3d5c;font-weight:600}
+  footer{margin-top:22px;font-size:.82rem;color:#5a6a7d;text-align:center}
+  footer a{color:#5a6a7d}
+  .legal{font-size:.85rem;color:#37475a}
+  .legal h3{margin:14px 0 6px;color:#0f3d5c;font-size:.95rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>How Much Does It Cost to Build a House in 2026?</h1>
+    <p>Free calculator + checklist by a diploma civil engineer. Enter your floor area and get
+       cement, rebar and total cost estimates in seconds.</p>
+  </header>
+
+  <section class="card">
+    <h2>What you get — free</h2>
+    <ul class="bullets">
+      <li><strong>Total cost estimate</strong> using 2026 US price ranges per square foot</li>
+      <li><strong>Material quantities</strong> — cement bags and rebar weight for your floor area</li>
+      <li><strong>Budget checklist</strong> — the 5 costs people forget (permits, utilities, grading, driveway, landscaping)</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Try the quick estimator</h2>
+    <label for="area">Total floor area (sq ft)</label>
+    <input id="area" type="number" inputmode="numeric" min="100" max="20000" placeholder="e.g. 1500">
+    <label for="finish">Finish level</label>
+    <select id="finish">
+      <option value="150">Standard (~$150 / sq ft)</option>
+      <option value="200" selected>Mid-range (~$200 / sq ft)</option>
+      <option value="250">High-end (~$250 / sq ft)</option>
+    </select>
+    <div class="result" id="result"></div>
+    <p class="note">Estimates only — local prices, soil and building codes vary. Land is not included.</p>
+  </section>
+
+  <section class="card">
+    <h2>Get the full calculator + checklist</h2>
+    <p class="trust">The full version adds slab, brick and concrete calculators plus the printable
+       budget checklist. It is free — complete one quick offer to unlock your download.
+       No payment required.</p>
+    <!-- OGAds content-locker link goes here after account approval.
+         Replace the href below with the locker URL and add sub-ID tracking per traffic source
+         (e.g. ?sub1=yt_shorts, ?sub1=pinterest, ?sub1=x, ?sub1=quora). -->
+    <a class="cta" href="#unlock" id="unlock-btn">Unlock the Free Calculator</a>
+    <p class="note">Free — complete one quick offer to unlock your download. No payment required.</p>
+  </section>
+
+  <section class="card trust">
+    <h2>Who made this</h2>
+    <p>I'm Mainoddin Hasan, a diploma civil engineer working in construction materials.
+       I built this from real construction estimating practice, with US price ranges updated for 2026.
+       I also build and fix WordPress websites — see my
+       <span class="fiverr"><a href="https://www.fiverr.com/mr_mainoddin_ha" rel="noopener">Fiverr profile</a></span>.</p>
+  </section>
+
+  <section class="card legal" id="privacy">
+    <h2>Privacy &amp; Terms</h2>
+    <h3>Privacy</h3>
+    <p>This page does not collect your name, email or payment details. The quick estimator runs
+       entirely in your browser. If you choose to unlock the full calculator, you will be sent to a
+       third-party offer provider (such as an app install or email sign-up) which has its own
+       privacy policy. Basic anonymous visit statistics may be collected to improve the page.</p>
+    <h3>Terms</h3>
+    <p>All figures are rough estimates for planning only and are not a quote, design or professional
+       advice for your specific project. Always confirm quantities with your builder or engineer and
+       check local prices and building codes before buying materials. The download is free after
+       completing one sponsor offer; no purchase is required on this page.</p>
+    <h3>Contact</h3>
+    <p>Questions: reach me through my
+       <a href="https://www.fiverr.com/mr_mainoddin_ha" rel="noopener">Fiverr profile</a>.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Mainoddin Hasan · <a href="#privacy">Privacy &amp; Terms</a></p>
+    <p>Estimates only — local prices and codes vary.</p>
+  </footer>
+
+</div>
+<script>
+  var area = document.getElementById('area');
+  var finish = document.getElementById('finish');
+  var result = document.getElementById('result');
+  function fmt(n){ return n.toLocaleString('en-US'); }
+  function calc(){
+    var a = parseFloat(area.value);
+    if(!a || a < 100){ result.style.display = 'none'; return; }
+    var rate = parseFloat(finish.value);
+    var total = a * rate;
+    var cementBags = Math.round(a * 0.4);
+    var rebarLow = Math.round(a * 1.0), rebarHigh = Math.round(a * 1.5);
+    result.innerHTML =
+      '<strong>Estimated build cost:</strong> $' + fmt(total) +
+      ' <span style="color:#5a6a7d">(range $' + fmt(a*150) + ' – $' + fmt(a*250) + ', land excluded)</span><br>' +
+      '<strong>Cement:</strong> ≈ ' + fmt(cementBags) + ' bags<br>' +
+      '<strong>Rebar:</strong> ≈ ' + fmt(rebarLow) + ' – ' + fmt(rebarHigh) + ' lb';
+    result.style.display = 'block';
+  }
+  area.addEventListener('input', calc);
+  finish.addEventListener('change', calc);
+</script>
+</body>
+</html>
